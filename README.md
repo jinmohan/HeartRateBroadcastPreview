@@ -1,0 +1,2 @@
+# HeartRateBroadcastPreview
+在浏览器上获取心率广播并且动态显示
